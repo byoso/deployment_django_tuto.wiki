@@ -1,6 +1,6 @@
 ## Ressources
-[Video 01 - overhaul](https://www.youtube.com/watch?v=mScd-Pc_pX0)
-[Video 02 - SSL certificate](https://www.youtube.com/watch?v=3_ZJWlf25bY&t=3204s)
+[Video 01 - overhaul](https://www.youtube.com/watch?v=mScd-Pc_pX0) ::
+[Video 02 - SSL certificate](https://www.youtube.com/watch?v=3_ZJWlf25bY&t=3204s) ::
 [same with text](https://londonappdeveloper.com/django-docker-deployment-with-https-using-letsencrypt/)
 
 ## build the docker images
