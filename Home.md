@@ -1,0 +1,1 @@
+Follow this steps for deploying easily, it is better do that at the beginning of a new project.
